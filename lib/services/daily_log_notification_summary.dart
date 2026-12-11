@@ -40,7 +40,7 @@ class DailyLogNotificationSummary {
         : DailyLog.fromData(dateKey, previousData);
     final changes = <String>[];
 
-    if (previous?.isPeriodDay != nextLog.isPeriodDay) {
+    if (previous != null && previous.isPeriodDay != nextLog.isPeriodDay) {
       changes.add(
         nextLog.isPeriodDay ? 'Period day logged' : 'Period day removed',
       );

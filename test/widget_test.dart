@@ -292,6 +292,7 @@ void main() {
       );
 
       expect(added.title, 'Daily entry added');
+      expect(added.body, isNot(contains('Period day removed')));
       expect(deleted.title, 'Daily entry deleted');
       expect(deleted.body, 'Mar 5: daily entry deleted.');
     });
